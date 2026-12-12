@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif; 
+}
+
+.main {
+    padding-top: 3cm;
+    padding-left: 2cm;
+}
+
+#Filling {
+    position: absolute;
+    font:family;
+    background-color: white;
+    height:9cm;
+    width: 9cm;
+    top: 3cm;
+    padding: 20px;
+    margin-left: 20cm;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optional for a nicer look */
+}
+
+#email,
+#password{
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9; /* Optional hover effect */
+}
